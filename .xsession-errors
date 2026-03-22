@@ -1,0 +1,117 @@
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting XAUTHORITY=/home/mint/.Xauthority
+/etc/X11/Xsession.d/30x11-common_xresources: line 16: has_option: command not found
+/etc/X11/Xsession.d/75dbus_dbus-launch: line 9: has_option: command not found
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+/etc/X11/Xsession.d/90x11-common_ssh-agent: line 9: has_option: command not found
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting XDG_CONFIG_DIRS=/etc/xdg/xdg-cinnamon:/etc/xdg
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting DESKTOP_SESSION=cinnamon
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PWD=/home/mint
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=cinnamon
+dbus-update-activation-environment: setting LOGNAME=mint
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1000/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting XAUTHORITY=/home/mint/.Xauthority
+dbus-update-activation-environment: setting XDG_GREETER_DATA_DIR=/var/lib/lightdm-data/mint
+dbus-update-activation-environment: setting GDM_LANG=en
+dbus-update-activation-environment: setting HOME=/home/mint
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LANG=C.UTF-8
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting USER=mint
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1000
+dbus-update-activation-environment: setting GTK3_MODULES=xapp-gtk3-module
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/cinnamon:/home/mint/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting GDMSESSION=cinnamon
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting _=/usr/bin/dbus-update-activation-environment
+discover_other_daemon: 1discover_other_daemon: 1discover_other_daemon: 1[cinnamon-settings-daemon-smartcard] Failed to start: no suitable smartcard driver could be found
+[cinnamon-settings-daemon-smartcard] Failed to start: no suitable smartcard driver could be found
+/usr/bin/cinnamon-launcher:61: DeprecationWarning: This process (pid=1868) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.cinnamon_pid = os.fork()
+Gjs-Message: 16:11:29.781: Profiler is disabled. Not setting up signals.
+Gjs-Message: 16:11:30.815: JS LOG: About to start Cinnamon (X11 backend)
+Gjs-Message: 16:11:31.376: JS LOG: [LookingGlass/info] Cinnamon.AppSystem.get_default() started in 0 ms
+Gjs-Message: 16:11:31.385: JS LOG: [LookingGlass/info] loading user theme: /usr/share/themes/Mint-Y-Dark-Aqua/cinnamon/cinnamon.css
+Gjs-Message: 16:11:31.450: JS LOG: [LookingGlass/info] added icon directory: /usr/share/themes/Mint-Y-Dark-Aqua/cinnamon
+Gjs-Message: 16:11:31.704: JS LOG: [LookingGlass/info] Animations: enabled (hardware rendering, enabled in settings)
+Gjs-Message: 16:11:31.778: JS LOG: [LookingGlass/info] NetworkManager agent: enabled
+Gjs-Message: 16:11:31.797: JS LOG: [LookingGlass/info] Cinnamon registered as the Polkit agent for the active session (c1)
+Gjs-Message: 16:11:31.798: JS LOG: [LookingGlass/info] SSH agent: enabled
+Gjs-Message: 16:11:31.899: JS LOG: [LookingGlass/info] loaded at Sun Mar 22 2026 16:11:31 GMT+0000 (Coordinated Universal Time)
+Gjs-Message: 16:11:31.899: JS LOG: Cinnamon started at Sun Mar 22 2026 16:11:31 GMT+0000 (Coordinated Universal Time)
+Gjs-Message: 16:11:32.005: JS LOG: [LookingGlass/info] No input sources defined, loading system defaults.
+current session already has an ibus-daemon.
+Gjs-Message: 16:11:32.123: JS LOG: [LookingGlass/info] ExtensionSystem started in 1 ms
+Gjs-Message: 16:11:32.123: JS LOG: [LookingGlass/info] DeskletManager started in 2 ms
+Gjs-Message: 16:11:32.123: JS LOG: [LookingGlass/info] SearchProviderManager started in 1 ms
+
+(csd-color:1717): csd-color-WARNING **: 16:11:32.273: failed to get edid: unable to get EDID for output
+
+(csd-color:1717): csd-color-WARNING **: 16:11:32.317: unable to get EDID for xrandr-Virtual1: unable to get EDID for output
+Cannot register authentication agent: GDBus.Error:org.freedesktop.PolicyKit1.Error.Failed: An authentication agent already exists for the given subject
+Gjs-Message: 16:11:35.331: JS LOG: [LookingGlass/info] Loaded applet removable-drives@cinnamon.org in 2970 ms
+Gjs-Message: 16:11:35.555: JS LOG: [LookingGlass/info] Installing settings for calendar@cinnamon.org
+Gjs-Message: 16:11:35.556: JS LOG: [LookingGlass/info] Settings successfully installed for calendar@cinnamon.org
+Gjs-Message: 16:11:35.849: JS LOG: [LookingGlass/info] Loaded applet calendar@cinnamon.org in 518 ms
+Gjs-Message: 16:11:35.882: JS LOG: [LookingGlass/info] Installing settings for cornerbar@cinnamon.org
+Gjs-Message: 16:11:35.882: JS LOG: [LookingGlass/info] Settings successfully installed for cornerbar@cinnamon.org
+Gjs-Message: 16:11:35.918: JS LOG: [LookingGlass/info] Loaded applet cornerbar@cinnamon.org in 65 ms
+Gjs-Message: 16:11:35.923: JS LOG: [LookingGlass/info] Installing settings for notifications@cinnamon.org
+Gjs-Message: 16:11:35.924: JS LOG: [LookingGlass/info] Settings successfully installed for notifications@cinnamon.org
+Gjs-Message: 16:11:36.303: JS LOG: [LookingGlass/info] Loaded applet notifications@cinnamon.org in 385 ms
+Gjs-Message: 16:11:36.315: JS LOG: Enabling WindowAttentionHandler
+Gjs-Message: 16:11:36.412: JS LOG: [LookingGlass/info] Loaded applet separator@cinnamon.org in 109 ms
+Gjs-Message: 16:11:36.449: JS LOG: [LookingGlass/info] Role locked: tray
+Gjs-Message: 16:11:36.471: JS LOG: [LookingGlass/info] Loaded applet systray@cinnamon.org in 54 ms
+cinnamon-session-binary[1489]: WARNING: t+20.70831s: Could not retrieve current screensaver active state: Timeout was reached
+Gjs-Message: 16:11:36.511: JS LOG: [LookingGlass/info] Installing settings for favorites@cinnamon.org
+Gjs-Message: 16:11:36.511: JS LOG: [LookingGlass/info] Settings successfully installed for favorites@cinnamon.org
+Gjs-Message: 16:11:36.529: JS LOG: [LookingGlass/info] Loaded applet favorites@cinnamon.org in 58 ms
+Gjs-Message: 16:11:36.546: JS LOG: calendar@cinnamon.org: Calendar events supported.
+Gjs-Message: 16:11:36.568: JS LOG: [LookingGlass/info] Installing settings for printers@cinnamon.org
+Gjs-Message: 16:11:36.569: JS LOG: [LookingGlass/info] Settings successfully installed for printers@cinnamon.org
+Gjs-Message: 16:11:36.715: JS LOG: [LookingGlass/info] Loaded applet printers@cinnamon.org in 186 ms
+Nemo-Message: 16:11:36.782: nemo-desktop: session is cinnamon, establishing proxy
+Gjs-Message: 16:11:36.811: JS LOG: [LookingGlass/info] Loaded applet keyboard@cinnamon.org in 92 ms
+Gjs-Message: 16:11:36.842: JS LOG: [LookingGlass/info] Installing settings for power@cinnamon.org
+Gjs-Message: 16:11:36.843: JS LOG: [LookingGlass/info] Settings successfully installed for power@cinnamon.org
+Gjs-Message: 16:11:36.928: JS LOG: [LookingGlass/info] Loaded applet power@cinnamon.org in 117 ms
+Gjs-Message: 16:11:36.959: JS LOG: [LookingGlass/info] Loaded applet xapp-status@cinnamon.org in 31 ms
+Gjs-Message: 16:11:37.162: JS LOG: [LookingGlass/info] Installing settings for grouped-window-list@cinnamon.org
+Gjs-Message: 16:11:37.163: JS LOG: [LookingGlass/info] Settings successfully installed for grouped-window-list@cinnamon.org
+blueman-applet 16.11.37 WARNING  PluginManager:150 __load_plugin: Not loading DhcpClient because its conflict has higher priority
+blueman-applet 16.11.37 WARNING  PluginManager:150 __load_plugin: Not loading PPPSupport because its conflict has higher priority
+Gjs-Message: 16:11:37.276: JS LOG: [LookingGlass/info] Role locked: panellauncher
+Gjs-Message: 16:11:37.277: JS LOG: [LookingGlass/info] Role locked: windowattentionhandler
+Gjs-Message: 16:11:37.298: JS LOG: [LookingGlass/info] Monitor Watch List updated: [0]
+Gjs-Message: 16:11:37.299: JS LOG: [LookingGlass/info] Loaded applet grouped-window-list@cinnamon.org in 339 ms
+Gjs-Message: 16:11:37.340: JS LOG: [LookingGlass/info] Installing settings for sound@cinnamon.org
+Gjs-Message: 16:11:37.340: JS LOG: [LookingGlass/info] Settings successfully installed for sound@cinnamon.org
+Gjs-Message: 16:11:37.390: JS LOG: [LookingGlass/info] Loaded applet sound@cinnamon.org in 91 ms
+Gjs-Message: 16:11:37.527: JS LOG: [LookingGlass/info] Installing settings for network@cinnamon.org
+Gjs-Message: 16:11:37.527: JS LOG: [LookingGlass/info] Settings successfully installed for network@cinnamon.org
+Gjs-Message: 16:11:37.534: JS LOG: [LookingGlass/info] Loaded applet network@cinnamon.org in 144 ms
+Gjs-Message: 16:11:37.594: JS LOG: [LookingGlass/info] Installing settings for menu@cinnamon.org
+Gjs-Message: 16:11:37.594: JS LOG: [LookingGlass/info] Settings successfully installed for menu@cinnamon.org
+Gjs-Message: 16:11:37.907: JS LOG: [LookingGlass/info] Loaded applet menu@cinnamon.org in 373 ms
+Gjs-Message: 16:11:37.907: JS LOG: [LookingGlass/info] AppletManager started in 5806 ms
+Gjs-Message: 16:11:37.915: JS LOG: [LookingGlass/info] Cinnamon took 7100 ms to start
+Gjs-Message: 16:11:38.302: JS LOG: Unknown network device type, is 32
+Gjs-Message: 16:11:38.469: JS LOG: [LookingGlass/info] GPU offload supported: false
+blueman-applet 16.12.02 WARNING  DiscvManager:122 update_menuitems: warning: Adapter is None
+cinnamon-screensaver: no process found
+mate-screensaver: no process found
+light-locker: no process found
